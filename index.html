@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HOME</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+
+body {  
+      margin: 0;  
+      font-family: 'Cairo', sans-serif;  
+      background-color: #888;  
+      color: #fff ; 
+    }  
+
+    header {  
+      background-color: #222;  
+      padding: 10px 20px;  
+      display: flex;  
+      justify-content: space-between;  
+      align-items: center;  
+      height: 80px;  
+    }  
+
+    header img {  
+      height: 60px;  
+    }
+
+    .header-title {  
+      color: #fff;  
+      font-size: 36px;  
+      font-weight: bold;  
+      text-align: center;  
+    }
+
+    nav a {  
+      color: #fff;  
+      text-decoration: none;  
+      margin: 0 15px;  
+      font-weight: bold;  
+    }  
+
+    .hero {  
+      background: linear-gradient(to right, #555, #222);  
+      padding: 100px 20px;  
+      text-align: center;  
+    }  
+
+    .hero h2 {  
+      font-size: 36px;  
+      margin-bottom: 20px;  
+    }  
+
+    .hero p {  
+      font-size: 18px;  
+      color: #ddd;  
+    }  
+
+    .about {  
+      background-color: #222;  
+      padding: 40px 20px;  
+      text-align: center;  
+      margin: 20px auto;  
+      max-width: 900px;  
+      border-radius: 10px;  
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);  
+    }  
+
+    .about h3 {  
+      font-size: 30px;  
+      margin-bottom: 20px;  
+    }  
+
+    .about p {  
+      font-size: 18px;  
+      color: #efefef;  
+      max-width: 800px;  
+      margin: 0 auto;  
+    }  
+
+    .subscriptions {  
+      background-color: #111;  
+      padding: 35px 20px;  
+      text-align: center;  
+    }  
+
+    .subscriptions h3 {  
+      font-size: 28px;  
+      margin-bottom: 30px;  
+      color: #fff;  
+    }  
+    .packages {  
+      display: flex;  
+      justify-content: center;  
+      flex-wrap: wrap;  
+      gap: 20px;  
+    }  
+
+    .package {  
+      background-color: #222;  
+      padding: 20px;  
+      border-radius: 10px;  
+      width: 280px;  
+      text-align: center;  
+      transition: all 0.3s ease;  
+    }  
+
+    .package:hover {  
+      transform: translateY(-5px);  
+    }  
+
+    .package h4 {  
+      font-size: 22px;  
+      margin-bottom: 15px;  
+      color: #ffffff;  
+    }  
+
+    .package ul {  
+      list-style: none;  
+      padding: 0;  
+      margin: 0 0 15px 0;  
+      text-align: right;  
+      color: #ddd;  
+    }  
+
+    .package ul li {  
+      margin-bottom: 8px;  
+    }  
+
+    .package p {  
+      color: #fff;  
+      margin-bottom: 10px;  
+    }  
+
+    .package button {  
+      background-color: #fff;  
+      color: #000;  
+      padding: 10px 20px;  
+      border: none;  
+      border-radius: 5px;  
+      cursor: pointer;  
+      font-weight: bold;  
+      transition: background-color 0.3s;  
+    }  
+
+    .package button:hover {  
+      background-color: #ddd;  
+    }  
+    .whatsapp {  
+      position: fixed;  
+      bottom: 20px;  
+      left: 20px;  
+      background-color: #25D366;  
+      color: white;  
+      padding: 15px 20px;  
+      border-radius: 50px;  
+      text-decoration: none;  
+      font-size: 16px;  
+      display: flex;  
+      align-items: center;  
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);  
+      z-index: 1000;  
+    }  
+     .whatsapp img {  
+      width: 24px;  
+      margin-left: 10px;  
+    }  
+     .footer {  
+      background-color: #222;  
+      text-align: center;  
+      padding: 30px 20px;  
+      font-size: 16px;  
+      color: #aaa;  
+    } 
+     .footer a {  
+      color: #cccccc;  
+      text-decoration: none;  
+      margin: 0 10px;  
+    }  
+
+    .footer .social-icons img {
+      width: 20px;
+      height: 20px;
+    }
+      img {
+      max-width: 100%;
+      height: auto;
+    }
+     .header-title {
+        font-size: 24px;
+        margin-top: 10px;
+   }
+    nav a {
+        display: block;
+        margin: 10px 0;
+   }
+   .hero {
+        padding: 50px 15px;
+   }
+
+  .hero h2 {
+        font-size: 24px;
+   }
+  .hero p {
+        font-size: 16px;
+    }
+    
+      .about {
+        padding: 20px 15px;
+    }
+    .about h3 {
+        font-size: 22px;
+    }
+
+      .about p {
+        font-size: 16px;
+    }
+    .whatsapp {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    .footer {
+        font-size: 14px;
+        padding: 20px 15px;
+    }
+    p-bar {
+      background-color: #111;
+      color: #fff;
+      font-size: 14px;
+      padding: 5px 20px;
+    }
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .top-bar .social-icons a {
+      color: #fff;
+      margin-left: 10px;
+      font-size: 16px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .top-bar .social-icons a:hover {
+      color: #25D366; /* لون الواتساب */
+    }
+      header {
+      background-color: #222;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    .header-title {
+      color: #fff;
+      font-size: 36px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .calculator {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+
+
+
+
+
+
+
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+    .result {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  .testimonial-slider {
+  max-width: 800px;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  flex: 0 0 100%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.slide img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.slide h4 {
+  margin: 5px 0;
+  color: #222;
+}
+
+.slide p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+/* موبايل */
+@media (max-width: 600px) {
+  .slide {
+    padding: 15px;
+  }
+  .slide p {
+    font-size: 14px;
+  }
+}
+
+  
+.shopping-cart {
+    position: fixed; /* ثابت أثناء التمرير */
+    top: 100px; /* المسافة من أعلى الصفحة */
+    right: 20px; /* المسافة من الجنب */
+    background-color: #234fa1;
+    color: #fff;
+    font-size: 24px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s, background-color 0.2s;
+    z-index: 1000;
+}
+
+.shopping-cart:hover {
+    background-color: #000000;
+    transform: scale(1.1);
+}
+
+/* نافذة السلة المنبثقة */
+#cart-popup {
+    display: none;
+    position: fixed;
+    top: 180px; /* أسفل الزر */
+    right: 20px;
+    width: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: #000000;
+    border: 2px solid #333;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    font-family: 'Cairo', sans-serif;
+    z-index: 999;
+}
+
+.cart-item { display: flex; justify-content: space-between; margin: 5px 0; }
+
+#checkout-btn {
+    width:100%;
+    padding:10px;
+    background-color:#6d0c0c;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+    display:none;
+    margin-top: 10px;
+}
+
+
+        .cart-item { display: flex; justify-content: space-between; margin: 5px 0; }
+
+        /* زر إكمال الدفع */
+        #checkout-btn {
+            width:100%;
+            padding:10px;
+            background-color:#28a745;
+            color:rgb(0, 0, 0);
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+            display:none; /* مخفي في البداية */
+            margin-top: 10px;
+        }
+
+
+
+</style>
+</head>
+<body>
+<a class="shopping-cart" href="javascript:void(0)" onclick="toggleCart()" title="سلة التسوق">🛒</a>
+<!-- نافذة السلة المنبثقة -->
+<div id="cart-popup">
+<h3>Cart</h3>
+<div id="cart-items"></div>
+<h4>الإجمالي: <span id="total">0</span> جنيه</h4>
+<a href="newpay.html">
+<button id="checkout-btn" onclick="goToCheckout()">إكمال الدفع</button>
+</a>
+</div>
+<div style="text-align:center; margin: 30px 0;">
+<img alt="Image" src="new.png" style="max-width: 200px; height: auto;"/>
+</div>
+<section class="hero">
+<h2>مش مجرد تدريب.. دي تجربة ورحلة كاملة</h2>
+<p>النوم الجيد = نتائج أفضل</p>
+<p>التمرين في البيت ممكن يكون بنفس فعالية الجيم لو كنت ملتزم.</p>
+<p>الشدة في التمرين أهم من التكرار العشوائي. التركيز على الجودة، مش الكم.</p>
+<p>الميزان مش المقياس الوحيد لنجاحك في التمرين؛ التركيز على التغيرات في شكل الجسم أفضل.</p>
+<p>زيادة الوزن مش دايمًا معناها زيادة في الدهون، ممكن تكون نتيجة لزيادة في العضلات أو احتباس الماء.</p>
+<p>"العقل يحدد حدودك، والجسم يتبع." – آرنولد شوارزنيجر (Arnold Schwarzenegger)</p>
+</section>
+<section class="about">
+<h3>about jemenez</h3>
+<div style="text-align:center; margin: 30px 0;">
+<img alt="Dumbbell Image" src="DUM.png" style="max-width: 200px; height: auto;"/>
+</div>
+<p>احنا تيم شباب مصري</p>
+<p>  احنا مش مجرد مدربين بس، احنا تيم كامل معاك فكل خطوه ومعاك مدربين ليهم خبرة عالية في مجال التدريب والتخسيس والإعداد البدني والتاهيلي ، ومعاك كمان متخصصين تغذية معاهم شهدات تقيله عشان تتمرن بكفاءة ويوصلك لهدفك بأسرع وقت وبشكل آمن وبصحه كويسه ومعاك خدمه عملاء موجودين24 ساعه علي مدار الاسبوع عشان يردوا علي اسالتكم</p>
+<p>موجودين بقالنا سنتين في الساحه ومكملين</p>
+<p>We are a team of Egyptian youth.
+
+We are not just trainers. We are a complete team at your service every step of the way. We have highly experienced trainers in the fields of training, weight loss, physical preparation, and rehabilitation. We also have nutrition specialists with extensive certifications to help you train efficiently and achieve your goals as quickly, safely, and in good health. We also have customer service available 24 hours a day, seven days a week to answer your questions.
+
+We have been in the field for two years and we are continuing to do so.</p>
+</section>
+<section class="calorie-calculator" style="background:#222; padding:40px 20px; text-align:center; margin-top:20px;">
+<h3 style="color:#fff; font-size:28px; margin-bottom:20px;">Calorie calculator</h3>
+<!-- البوكس الكامل -->
+<div style="max-width:400px; margin:auto; background:#333; padding:20px; border-radius:15px; box-shadow:0 0 15px rgba(0,0,0,0.4); text-align:right;">
+<div style="margin-bottom:15px;">
+<label style="color:#fff; display:block; margin-bottom:5px;"></label>
+<input id="weight" placeholder="weight" style="width:100%; padding:10px; border-radius:5px; border:none; box-sizing:border-box;" type="number"/>
+</div>
+<div style="margin-bottom:15px;">
+<label style="color:#fff; display:block; margin-bottom:5px;"></label>
+<input id="height" placeholder="height" style="width:100%; padding:10px; border-radius:5px; border:none; box-sizing:border-box;" type="number"/>
+</div>
+<div style="margin-bottom:15px;">
+<label style="color:#fff; display:block; margin-bottom:5px;"></label>
+<input id="age" placeholder="age" style="width:100%; padding:10px; border-radius:5px; border:none; box-sizing:border-box;" type="number"/>
+</div>
+<div style="margin-bottom:15px;">
+<label style="color:#fff; display:block; margin-bottom:5px;"></label>
+<select id="gender" style="width:100%; padding:10px; border-radius:5px; border:none;">
+<option value="male">male</option>
+<option value="female">female</option>
+</select>
+</div>
+<div style="margin-bottom:20px;">
+<label style="color:#fff; display:block; margin-bottom:5px;">
+<select id="activity" style="width:100%; padding:10px; border-radius:5px; border:none;">
+<option value="1.2">قليل أو بدون نشاط</option>
+<option value="1.375">نشاط خفيف (تمارين 1-3 أيام)</option>
+<option value="1.55">نشاط متوسط (تمارين 3-5 أيام)</option>
+<option value="1.725">نشاط عالي (تمارين 6-7 أيام)</option>
+<option value="1.9">نشاط عالي جدًا (تمارين شديدة أو عمل بدني)</option>
+</select>
+</label></div>
+<button onclick="calculateCalories()" style="background:rgb(86, 81, 81); color:#ffffff; padding:12px; width:100%; border:none; border-radius:5px; font-weight:bold;">done</button>
+<p id="result" style="color:rgb(255, 255, 255); font-size:20px; margin-top:20px; text-align:center;"></p>
+</div>
+</section>
+<section class="subscriptions">
+<h3>Subscriptions</h3>
+<div class="packages">
+<!-- الباقة الشهرية -->
+<div class="package">
+<h4>الباقة الشهريّة</h4>
+<ul>
+<li>بنظم سوا نظام تدريبي كامل متكامل بناء علي مستواك الحالي و عدد الأيام المتاحة لك علي مدار الأسبوع</li>
+<p>________________________________________</p>
+<li>هتتعلم كل حاجه عن حساب سعراتك الحرارية و الماكروز (البروتين, النشويات, الدهون)</li>
+<p>________________________________________</p>
+<li>متجدد أسبوعيًا – قابل للتعديل حسب جدولك واحتياجاتك</li>
+<p>________________________________________</p>
+<li>+10 ايام هديه</li>
+</ul>
+<h3>850 EGP</h3>
+<p>لفترة محدودة خصم 50%</p>
+<button onclick="addToCart('منتج 1', 850)">add to cart</button>
+</div>
+<!-- الباقة السنوية -->
+<div class="package">
+<h4>الباقة السنوية</h4>
+<ul>
+<li>بنظم سوا نظام تدريبي كامل متكامل بناء علي مستواك الحالي و عدد الأيام المتاحة لك علي مدار الأسبوع</li>
+<p>________________________________________</p>
+<li>هتتعلم كل حاجه عن حساب سعراتك الحرارية و الماكروز (البروتين, النشويات, الدهون)</li>
+<p>________________________________________</p>
+<p>نصائح وقائية لإصابات محتملة</p>
+<p>________________________________________</p>
+<li>متابعة طبية لضمان سلامتك</li>
+<p>________________________________________</p>
+<li>تواصل مباشر مع التيم ليدر طوال الأسبوع</li>
+<p>________________________________________</p>
+<li>دعم فني وتقني لحل أي مشاكل</li>
+</ul>
+<h3>3000 EGP</h3>
+<button onclick="addToCart('منتج 2', 3000)">add to cart</button> </div>
+<!-- باقة الصحاب -->
+<div class="package">
+<h4>باقة الصحاب</h4>
+<p>عارفين إن الالتزام صعب لوحدك...عملانا عشانكوا عرض الصحاب اسألوا عليه !</p>
+<ul>
+<li>خصم 25% عند الاشتراك </li>
+</ul>
+<div style="text-align:center; margin-bottom: 30px;">
+<img alt="2twin" src="2twin.png" style="max-width: 150px; height: auto;"/>
+</div>
+<button onclick="window.location.href='https://wa.me/201148410398'">اسأل عن الباقة</button>
+</div>
+<div class="package">
+<h4>Plan ليك</h4>
+<p>مش عارف تبدأ منين؟ أو محتاج خطة مختلفة عن الباقات الموجودة؟</p>
+<ul>
+<li>تواصل, حددالنظام ال علي مزاجكك  مع حد من افراد التيم</li>
+<li> استشارة مجانية مبدئية</li>
+</ul>
+<button onclick="window.location.href='https://wa.me/201148410398'">اتواصل معانا دلوقتي</button>
+</div>
+</div>
+<!-- قسم آراء العملاء بسلايدر -->
+<h3 style="color:#ffffff; font-size:28px; margin-bottom:20px;">
+     شركاء نجاح
+
+  </h3>
+<img alt="عميل 1" src="client1.jpg"/>
+<img alt="عميل 2" src="client2.jpg"/>
+
+</section>
+<a class="whatsapp" href="https://wa.me/201148410398" target="_blank">
+<img alt="واتساب" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"/>  
+    تواصل على واتساب  
+  </a>
+<div class="footer">
+<div class="social-icons">
+<a href="https://www.instagram.com/jemenezzz/?hl=ar#" target="_blank">
+<img alt="Instagram" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"/>  
+follow us      </a>
+</div>
+<footer class="footer_wrap footer_custom footer_custom_footer-main-ar scheme_default">
+<div class="footer-container" style="display: flex; flex-wrap: wrap; justify-content: space-between; background: #222; color: #fff; padding: 20px; text-align: center;">
+<!-- الصندوق الأول -->
+<div class="footer-box" style="flex: 1; min-width: 200px; margin: 10px;">
+<h3>كل الدعم لاخواتنا بفلسطين ❤️</h3>
+<p>الصفحه دايمًا تحت التطوير</p>
+<p>مصر / EGP 📍</p>
+</div>
+<!-- الصندوق الثاني -->
+<div class="footer-box" style="flex: 1; min-width: 200px; margin: 10px;">
+<h3>© 2025 jemenez - جميع الحقوق محفوظة</h3>
+<a href="mailto:jemenezfit@gmail.com" style="color: #f0f0f0;">jemenezfit@gmail.com</a>
+<div style="color: white; font-family: 'Cairo', sans-serif; text-align: center; margin-top: 20px;">
+<p id="current-time"></p>
+<p id="last-modified"></p>
+</div>
+<!-- ضع هذا في المكان الذي تريد ظهور "آخر تعديل" فيه (مثلاً داخل الفوتر) -->
+<div class="last-update-wrap" dir="rtl" style="font-family:'Cairo', system-ui, sans-serif; line-height:1.9; font-size:14px;">
+<div><strong>آخر تعديل:</strong> <span id="lastModHijri">جاري الحساب…</span></div><span id="lastModGreg"></span>
+</div>
+<script>
+function calculateCalories() {
+  let weight = parseFloat(document.getElementById('weight').value);
+  let height = parseFloat(document.getElementById('height').value);
+  let age = parseFloat(document.getElementById('age').value);
+  let gender = document.getElementById('gender').value;
+  let activity = parseFloat(document.getElementById('activity').value);
+
+  if (!weight || !height || !age) {
+    document.getElementById('result').innerHTML ="Fill all boxes";
+    return;
+  }
+    let bmr;
+  if (gender === "male") {
+    bmr = 88.362 + (13.397 * weight) + (4.799 * height) - (5.677 * age);
+  } else {
+    bmr = 447.593 + (9.247 * weight) + (3.098 * height) - (4.330 * age);
+  }
+
+  let calories = bmr * activity;
+
+  // حساب الماكروز (تقريبياً)
+  let protein = weight * 2; // جرام بروتين لكل كجم وزن
+  let proteinCalories = protein * 4;
+
+  let fat = (calories * 0.25) / 9; // 25% من السعرات دهون
+  let fatCalories = fat * 9;
+
+  let carbsCalories = calories - (proteinCalories + fatCalories);
+  let carbs = carbsCalories / 4;
+
+  document.getElementById('result').innerHTML =
+    " Your daily need: " + Math.round(calories) + " Kcal <br>" +
+    "protein:" + Math.round(protein) + " gm<br>" +
+    "Carb:" + Math.round(carbs) + "gm<br>" +
+    "fat:" + Math.round(fat) + " gm";
+}
+
+
+          let cart = [];
+
+    function addToCart(name, price) {
+        const existing = cart.find(item => item.name === name);
+        if (existing) {
+            existing.qty += 1;
+        } else {
+            cart.push({ name, price, qty: 1 });
+        }
+        renderCart();
+        showCheckoutButton(); // إظهار زر الدفع عند إضافة أي منتج
+    }
+
+    function removeFromCart(name) {
+        cart = cart.filter(item => item.name !== name);
+        renderCart();
+        if(cart.length === 0) hideCheckoutButton(); // إخفاء زر الدفع إذا السلة فارغة
+    }
+
+    function renderCart() {
+        const cartDiv = document.getElementById('cart-items');
+        const totalSpan = document.getElementById('total');
+        cartDiv.innerHTML = '';
+        let total = 0;
+
+        cart.forEach(item => {
+            total += item.price * item.qty;
+            const div = document.createElement('div');
+            div.className = 'cart-item';
+            div.innerHTML = `${item.name} x ${item.qty} - ${item.price * item.qty} جنيه 
+            <button onclick="removeFromCart('${item.name}')">إزالة</button>`;
+            cartDiv.appendChild(div);
+        });
+
+        totalSpan.textContent = total;
+    }
+
+    function toggleCart() {
+        const popup = document.getElementById('cart-popup');
+        popup.style.display = popup.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function showCheckoutButton() {
+        document.getElementById('checkout-btn').style.display = 'block';
+    }
+
+    function hideCheckoutButton() {
+        document.getElementById('checkout-btn').style.display = 'none';
+    }
+function goToCheckout() {
+    // تخزين السلة في LocalStorage
+    localStorage.setItem('cart', JSON.stringify(cart));
+    // الانتقال إلى صفحة الدفع
+    window.location.href = 'newpay.html';
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(function () {
+  // 1) الحصول على تاريخ آخر تعديل من المتصفح
+  const raw = document.lastModified;
+  let d = raw ? new Date(raw) : new Date();
+  if (isNaN(d)) d = new Date(); // احتياطي لو رجع نص غير قابل للتحويل لتاريخ
+
+  // 2) مُنسِّقات الوقت/التاريخ
+  const timeFmt = new Intl.DateTimeFormat('ar-EG', {
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+  });
+  const gregFmt = new Intl.DateTimeFormat('ar-EG', {
+    weekday: 'long', day: '2-digit', month: 'long', year: 'numeric'
+  });
+
+  // مبدئيًا نحاول تقويم "أم القرى" للهجري، ثم نهبط إلى "islamic" إن لزم
+  function formatHijri(date) {
+    try {
+      return new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura', {
+        weekday: 'long', day: '2-digit', month: 'long', year: 'numeric'
+      }).format(date);
+    } catch (_) {
+      try {
+        return new Intl.DateTimeFormat('ar-SA-u-ca-islamic', {
+          weekday: 'long', day: '2-digit', month: 'long', year: 'numeric'
+        }).format(date);
+      } catch (_) {
+        return null; // المتصفح لا يدعم التقويم الهجري
+      }
+    }
+  }
+
+  const timeStr  = timeFmt.format(d);
+  const gregStr  = gregFmt.format(d);
+  const hijriStr = formatHijri(d);
+
+  // 3) الحقن في الصفحة
+  const hijriEl = document.getElementById('lastModHijri');
+  const gregEl  = document.getElementById('lastModGreg');
+
+ 
+  if (hijriStr) {
+    hijriEl.textContent = `${hijriStr} — ${timeStr}`;
+  } else {
+    hijriEl.textContent = 'التاريخ الهجري غير مدعوم على هذا المتصفح';
+  }
+
+  gregEl.textContent = `${gregStr} — ${timeStr}`;
+})();
+</script>
+</div>
+<!-- الصندوق الثالث (صورة) -->
+<div class="footer-box" style="flex: 1; min-width: 200px; margin: 10px;">
+<img alt="Image" src="new.png" style="max-width: 200px; height: auto;"/>
+</div>
+<div style="color: white; font-family: 'Cairo', sans-serif; text-align: center; margin-top: 20px;">
+<p id="current-time"></p>
+<p id="last-modified"></p>
+</div>
+</div>
+</footer>
+</div></body>
+</html>
